@@ -6,24 +6,29 @@ Portfolio professionnel statique de Michaël Bongonda, étudiant en génie logic
 
 ```text
 .
-├── index.html                  # Page unique du portfolio
-├── styles.css                  # Styles et responsive
-├── script.js                   # JavaScript léger
-├── logo.svg                    # Identité visuelle
-├── og.png                      # Aperçu Open Graph
-├── cv-michael-bongonda.pdf     # CV téléchargeable
-├── repere-*.webp               # Captures du projet Repère
-├── postbac-*.webp              # Captures du projet PostBac
+├── index.html
+├── _config.yml
 ├── robots.txt
-└── sitemap.xml
+├── sitemap.xml
+├── cv-michael-bongonda.pdf
+├── README.md
+└── assets/
+    ├── css/styles.css
+    ├── js/script.js
+    ├── icons/logo.svg
+    └── images/
+        ├── og.png
+        ├── repere-*.webp
+        └── postbac-*.webp
 ```
 
-## Technologies
+## Choix techniques
 
-- HTML sémantique
+- Une seule page HTML : `index.html`
 - CSS natif, responsive et sans framework
 - JavaScript natif, sans dépendance
-- GitHub Pages
+- Ressources statiques regroupées dans `assets/`
+- GitHub Pages pour l’hébergement
 
 ## Développement local
 
