@@ -120,3 +120,23 @@ h1 span { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+@media (min-width: 701px) {
+  /* Menu dans l'en-tête */
+  .site-nav {
+    position: fixed;
+    z-index: 90;
+    top: 0;
+    height: 76px;
+    right: max(20px, calc((100% - var(--content)) / 2));
+  }
+
+  /* Captures plus grandes et centrées */
+  .project-gallery { justify-content: center; gap: 28px; }
+  .project-gallery figure { flex: 0 0 250px; }
+  .project-gallery img { height: 440px; }
+
+  /* Contact sur une colonne centrée */
+  .site-footer { grid-template-columns: 1fr; justify-items: center; }
+  .footer-note { text-align: center; }
+}
