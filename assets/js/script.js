@@ -13,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
     nav.classList.toggle("is-open", open);
-    nav.setAttribute("aria-hidden", String(!open));
     backdrop.classList.toggle("is-visible", open);
     document.body.classList.toggle("menu-open", open);
   };
